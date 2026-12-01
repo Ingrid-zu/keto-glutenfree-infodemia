@@ -1,0 +1,8 @@
+﻿Campo,Definicion,Formato,Regla
+video_id,Clave interna de video,V01...,No implica orden cronológico
+comentario_id,Clave interna del comentario,C01...,Única en muestra
+parafrasis,Resumen sin copiar datos personales,Texto,No es transcripción literal
+categoria_principal,Tema dominante del comentario,Categoría,Una categoría por fila
+fecha_exacta,Fecha de publicación,AAAA-MM-DD,No inventar a partir de hace N años
+metodo,Cómo se obtuvo,Texto,"Captura manual, no scraping"
+url,Enlace comprobado del video,URL,Vacío cuando no se vinculó captura a URL con certeza
