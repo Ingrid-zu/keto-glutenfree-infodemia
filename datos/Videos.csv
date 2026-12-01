@@ -1,6 +1,6 @@
-﻿ID,Canal,Titulo visible,URL verificada,Tipo,Narrativa,Comercializacion,Fuente
+﻿ID,Canal,Titulo visible,URL registrada,Tipo,Narrativa,Comercializacion,Fuente
 V01,María Chefdemicasa,5 recetas para una dieta KETO,https://www.youtube.com/watch?v=--q4s5fMLvU,Keto,Promesa de pérdida de peso; experiencia personal,Sin venta visible en captura,captura
-V02,Diana Zhu,"Pan-bizcocho de chocolate keto sin harina, sin gluten, sin azúcar",,Keto + sin gluten,Etiquetas nutricionales múltiples,Recetarios digitales,captura
-V03,Keto con Laura,Keto cheesecake cremosa sin gluten y sin azúcar,,Keto + sin gluten,Etiquetas de receta y postre,Ebook gratuito y tienda,captura
-V04,Keto con Laura,Diferencia entre dieta keto y dieta low carb,,Educación keto,Explicación de diferencias,No consta en captura,captura
-V05,DR LA ROSA,Los pros y contras de una dieta keto y low carb,,Comparación keto,Pros y contras; herramienta con IA,Promoción de herramienta digital,captura
+V02,Diana Zhu,"Pan-bizcocho de chocolate keto sin harina, sin gluten, sin azúcar",https://youtu.be/wFRU0lc_17A,Keto + sin gluten,Etiquetas nutricionales múltiples,Recetarios digitales,captura
+V03,Keto con Laura,Keto cheesecake cremosa sin gluten y sin azúcar,https://youtu.be/SMmoxhKfW-o,Keto + sin gluten,Etiquetas de receta y postre,Ebook gratuito y tienda,captura
+V04,Keto con Laura,Diferencia entre dieta keto y dieta low carb,https://youtu.be/AVSpCrpJqzI,Educación keto,Explicación de diferencias,No consta en captura,captura
+V05,DR LA ROSA,Los pros y contras de una dieta keto y low carb,https://youtu.be/CDb7NdWBQ8o,Comparación keto,Pros y contras; herramienta con IA,Promoción de herramienta digital,captura
