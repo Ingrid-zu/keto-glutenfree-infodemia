@@ -1,0 +1,30 @@
+﻿Video,ID,Autor tipo,Parafrasis,Categoria,Metodo,Fecha exacta,Sentimiento
+V01,C01,Creadora,Presenta recetas y experiencia de pérdida de peso,Afirmación de salud,Captura manual,No disponible,No aplica
+V01,C02,Usuario,Cuenta pérdida de peso en pocos días,Experiencia personal,Captura manual,No disponible,Positivo
+V01,C03,Usuario,Elogia las recetas aun sin seguir dieta,Valoración,Captura manual,No disponible,Positivo
+V01,C04,Usuario,Asocia dieta con mejoría de condición médica,Afirmación de salud,Captura manual,No disponible,Positivo
+V01,C05,Usuario,Agradece que haya recetas keto,Valoración,Captura manual,No disponible,Positivo
+V01,C06,Usuario,Pide más recetas keto,Solicitud de contenido,Captura manual,No disponible,Neutral
+V01,C07,Usuario,Agradece y elogia,Valoración,Captura manual,No disponible,Positivo
+V02,C08,Usuario,Pregunta dónde está la receta,Duda de receta,Captura manual,No disponible,Neutral
+V02,C09,Usuario,Comparte ingredientes de receta,Información de receta,Captura manual,No disponible,Neutral
+V02,C10,Usuario,Solicita lista de ingredientes en descripción,Duda de receta,Captura manual,No disponible,Neutral
+V02,C11,Usuario,Solicita ingredientes y cantidades,Duda de receta,Captura manual,No disponible,Neutral
+V02,C12,Usuario,Agradece uso de medidas comprensibles,Valoración,Captura manual,No disponible,Positivo
+V02,C13,Usuario,Dice haber preparado variante con otras harinas,Experiencia personal,Captura manual,No disponible,Neutral
+V03,C14,Usuario,Dice que le gustó la receta,Valoración,Captura manual,No disponible,Positivo
+V03,C15,Usuario,Pregunta por sustitución de ingrediente,Duda de receta,Captura manual,No disponible,Neutral
+V03,C16,Usuario,Agradece consejo sobre papel,Valoración,Captura manual,No disponible,Positivo
+V03,C17,Usuario,Dice que el canal le facilita su dieta,Experiencia personal,Captura manual,No disponible,Positivo
+V03,C18,Usuario,Agradece la receta,Valoración,Captura manual,No disponible,Positivo
+V04,C19,Usuario,Cuenta molestias y cambio de keto a low carb,Experiencia personal,Captura manual,No disponible,Negativo
+V04,C20,Usuario,Solicita recetas low carb,Solicitud de contenido,Captura manual,No disponible,Neutral
+V04,C21,Usuario,Cuenta que alterna ambas dietas,Experiencia personal,Captura manual,No disponible,Neutral
+V04,C22,Usuario,Cuenta pérdida de peso y alternancia keto/low carb,Experiencia personal,Captura manual,No disponible,Positivo
+V04,C23,Usuario,Interpreta keto como versión más estricta,Interpretación,Captura manual,No disponible,Neutral
+V04,C24,Usuario,Explica su enfoque personal de alimentación,Experiencia personal,Captura manual,No disponible,Neutral
+V05,C25,Usuario,Cuenta mejoría de marcadores médicos,Afirmación de salud,Captura manual,No disponible,Positivo
+V05,C26,Usuario,Relata cambios personales y energía,Experiencia personal,Captura manual,No disponible,Neutral
+V05,C27,Usuario,Agradece explicación del doctor,Valoración,Captura manual,No disponible,Positivo
+V05,C28,Usuario,Atribuye control de glucosa a cambio de alimentación,Afirmación de salud,Captura manual,No disponible,Positivo
+V05,C29,Usuario,Relata pérdida de peso y agradece,Experiencia personal,Captura manual,No disponible,Positivo
